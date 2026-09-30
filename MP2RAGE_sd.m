@@ -16,13 +16,13 @@ function [F0_arr,Zn_arr,finit_arr,all_F0,all_Zn,all_finit,PE_steps]=MP2RAGE_sd(T
 % PE_steps would for instance be 192 for 256 "partitions" (PE-steps in the innermost acquisition loop) with a partial Fourier factor of 6/8.
 
 % There are some lines that might need modification for different simulations which are: 
-% line 39 for b1_scale (B1+); 
-% line 40 for initial phase in the RF phase cycling; 
-% line 42 for k-space centre; 
-% lines 44-48 for TR_MP2RAGE/TI2/TI1/FA2/FA1;  
-% line 56 or 57 should be commented depending on partial Fourier; 
-% lines 148-150-152 if PD values different than 0.69, 0.82 or 1 are used for WM/GM/CSF,
-% and line 164 is for the name of the mat file saved from the simulations.
+% line 40 for b1_scale (B1+); 
+% line 41 for initial phase in the RF phase cycling; 
+% line 43 for k-space centre; 
+% lines 45-49 for TR_MP2RAGE/TI2/TI1/FA2/FA1;  
+% line 57 or 58 should be commented depending on partial Fourier; 
+% lines 149-151-153 if PD values different than 0.69, 0.82 or 1 are used for WM/GM/CSF,
+% and line 165 is for the name of the mat file saved from the simulations.
 
 % The outputs: It will produce files ending with the B1+ scale (for instance 1P2 for 120% B1+).
 % The outputs all_F0 will be the signals. For instance, for FA1 and FA2 changing from 1 to 10 degrees independently, 
