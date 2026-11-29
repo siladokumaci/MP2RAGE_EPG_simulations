@@ -19,7 +19,7 @@ There are **some lines in the MP2RAGE_sd function that might need modification**
 - line 39 for `b1_scale` (B1+); 
 - line 40 for initial phase in the RF phase cycling; 
 - line 42 for k-space centre; 
-- lines 44-48 for `TR_MP2RAGE`/`TI2`/`TI1`/`FA2`/`FA1`;  
+- lines 44-48 for `MP2RAGE_TR`/`TI2`/`TI1`/FA2/FA1;  
 - line 56 or 57 should be commented depending on partial Fourier; 
 - lines 148-150-152 if PD values different than 0.69, 0.82 or 1 are used for WM/GM/CSF;
 - and line 164 is for the name of the mat file saved from the simulations.
