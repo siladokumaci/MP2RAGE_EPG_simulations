@@ -19,7 +19,7 @@ function [F0_arr,Zn_arr,finit_arr,all_F0,all_Zn,all_finit,PE_steps]=MP2RAGE_sd(T
 % line 40 for b1_scale (B1+); 
 % line 41 for initial phase in the RF phase cycling; 
 % line 43 for k-space centre; 
-% lines 45-49 for TR_MP2RAGE/TI2/TI1/FA2/FA1;  
+% lines 45-49 for MP2RAGE_TR/TI2/TI1/FA2/FA1;  
 % line 57 or 58 should be commented depending on partial Fourier; 
 % lines 149-151-153 if PD values different than 0.69, 0.82 or 1 are used for WM/GM/CSF,
 % and line 165 is for the name of the mat file saved from the simulations.
