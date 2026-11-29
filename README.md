@@ -21,7 +21,7 @@ There are **some lines in the MP2RAGE_sd function that might need modification**
 - line 42 for k-space centre; 
 - lines 44-48 for `MP2RAGE_TR`/`TI2`/`TI1`/FA2/FA1;  
 - line 56 or 57 should be commented depending on partial Fourier; 
-- lines 148-150-152 if PD values different than 0.69, 0.82 or 1 are used for WM/GM/CSF;
+- lines 148-150-152 if `PD` values different than 0.69, 0.82 or 1 are used for WM/GM/CSF;
 - and line 164 is for the name of the mat file saved from the simulations.
 
 ## Outputs ##
@@ -29,7 +29,7 @@ There are **some lines in the MP2RAGE_sd function that might need modification**
 - The outputs `all_F0` will be the signals. For instance, for `FA1` and `FA2` changing from 1 to 10 degrees independently, `all_F0` will be a 1 x 100 cell array. 
 - For the current case, each cell will be of size 197 x 10 where 
 197 corresponds to 192 + 5. 192 is resulting from 256 "partitions" * 6/8 with the partial Fourier and 5
-is the result of storing the flip angles scaled by the B1+ and the `TI1`/`TI2`/`TR_MP2RAGE` times in the first 5 columns. 
+is the result of storing the flip angles scaled by the B1+ and the `TI1`/`TI2`/`MP2RAGE_TR` times in the first 5 columns. 
 - Partitions is the number of PE steps in the innermost acquisition loop.
 - The signal evolution for the TI2 signal is stored in the last column starting from the 6th element so the k-space centre for this case will be (192/3 + 1) + 5 = 70th element of that column and the TI1 signal is stored in the penultimate column.
 
