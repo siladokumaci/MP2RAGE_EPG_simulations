@@ -32,7 +32,6 @@ There are **some lines in the MP2RAGE_sd function that might need modification**
 is the result of storing the flip angles scaled by the B1+ and the TI1/TI2/TR_MP2RAGE times in the first 5 columns. 
 - Partitions is the number of PE steps in the innermost acquisition loop.
 - The signal evolution for the TI2 signal is stored in the last column starting from the 6th element so the k-space centre for this case will be (192/3 + 1) + 5 = 70th element of that column and the TI1 signal is stored in the penultimate column.
-The code can be written more efficiently but I hope you find this version useful :)
 
 ## Citation
 If you use or find the MP2RAGE simulation code helpful in your work, we would greatly appreciate a citation to the references below:
